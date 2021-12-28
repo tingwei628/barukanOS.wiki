@@ -8,6 +8,7 @@ Boot Loader 準備把 Kernel image 從硬碟讀到記憶體中，接者跳轉到
 OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIOS
 
 ### 參考影片
+[nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos) \
 [Ed Nutting](https://www.youtube.com/playlist?list=PLKbvCgwMcH7BX6Z8Bk1EuFwDa0WGkMnrz) \
 [Poncho](https://www.youtube.com/channel/UC15iQ_QzTPxB6yGzzifJfKA/playlists) \
 [CodePulse](https://www.youtube.com/watch?v=FkrpUaGThTQ&list=PLZQftyCk7_SeZRitx5MjBKzTtvk0pHMtp) \
