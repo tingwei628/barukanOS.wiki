@@ -1,5 +1,5 @@
-BIOS -> UEFI
-
+BIOS -> Legacy BIOS, UEFI BIOS
+BootLoader -> Grub(單階段啟動), Uboot(兩階段啟動，嵌入式專用)
 
 BIOS將Boot Loader(原本MBR內)載入到記憶體(RAM)後，並將控制權給 Boot Loader
 Boot Loader 準備把 Kernel image 從硬碟讀到記憶體中，接者跳轉到Kernel的入口點執行，開始啟動作業系統
