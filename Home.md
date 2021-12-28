@@ -9,7 +9,8 @@ OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIO
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
-*[Writing a Bootloader Part 1](http://3zanders.co.uk/2017/10/13/writing-a-bootloader/)
+*[Writing a Bootloader Part 1](http://3zanders.co.uk/2017/10/13/writing-a-bootloader/) \
+[osdev](https://wiki.osdev.org/Main_Page)
 ### 參考影片
 [nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos) \
 [Ed Nutting](https://www.youtube.com/playlist?list=PLKbvCgwMcH7BX6Z8Bk1EuFwDa0WGkMnrz) \
