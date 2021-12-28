@@ -1,3 +1,4 @@
+### 筆記
 BIOS -> Legacy BIOS, UEFI BIOS
 BootLoader -> Grub(單階段啟動), Uboot(兩階段啟動，嵌入式專用)
 
@@ -6,7 +7,7 @@ Boot Loader 準備把 Kernel image 從硬碟讀到記憶體中，接者跳轉到
 
 OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIOS
 
-參考影片 \
+### 參考影片
 [Poncho](https://www.youtube.com/channel/UC15iQ_QzTPxB6yGzzifJfKA/playlists) \
 [CodePulse](https://www.youtube.com/watch?v=FkrpUaGThTQ&list=PLZQftyCk7_SeZRitx5MjBKzTtvk0pHMtp) \
 [Nick Blundell](https://www.youtube.com/user/blundelnyt/videos)
