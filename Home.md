@@ -5,3 +5,8 @@ BIOS將Boot Loader(原本MBR內)載入到記憶體(RAM)後，並將控制權給 
 Boot Loader 準備把 Kernel image 從硬碟讀到記憶體中，接者跳轉到Kernel的入口點執行，開始啟動作業系統
 
 OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIOS
+
+參考影片 \
+[Poncho](https://www.youtube.com/channel/UC15iQ_QzTPxB6yGzzifJfKA/playlists) \
+[CodePulse](https://www.youtube.com/watch?v=FkrpUaGThTQ&list=PLZQftyCk7_SeZRitx5MjBKzTtvk0pHMtp) \
+[Nick Blundell](https://www.youtube.com/user/blundelnyt/videos)
