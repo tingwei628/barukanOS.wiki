@@ -15,7 +15,6 @@ OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIO
 [nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos) \
 [Ed Nutting](https://www.youtube.com/playlist?list=PLKbvCgwMcH7BX6Z8Bk1EuFwDa0WGkMnrz) \
 [Poncho](https://www.youtube.com/channel/UC15iQ_QzTPxB6yGzzifJfKA/playlists) \
-[CodePulse](https://www.youtube.com/watch?v=FkrpUaGThTQ&list=PLZQftyCk7_SeZRitx5MjBKzTtvk0pHMtp) \
 
 ### todo
 使用 UEFI \
