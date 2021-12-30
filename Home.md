@@ -17,7 +17,8 @@ $ means "address of here".
 $$ means "address of start of current section".
 So $-$$ means "current size of section".
 
-
+### MBR
+https://en.wikipedia.org/wiki/Master_boot_record#PTE
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
