@@ -19,6 +19,7 @@ So $-$$ means "current size of section".
 
 ### MBR
 https://en.wikipedia.org/wiki/Master_boot_record#PTE
+https://en.wikipedia.org/wiki/INT_13H
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
