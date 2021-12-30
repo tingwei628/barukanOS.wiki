@@ -10,6 +10,10 @@ OVMF(Open Virtual Machine Firmware)，提供QEMU拿來做為虛擬機的UEFI BIO
 ### NASM
 `$` evaluates to the assembly position at **`the beginning of the line containing the expression`**. `$$` evaluates to **`the beginning of the current section`**; so you can tell how far into the section you are by using **`($-$$)`**.
 
+$ means "address of here".
+$$ means "address of start of current section".
+So $-$$ means "current size of section".
+
 
 
 ### 文件
