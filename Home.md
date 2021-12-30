@@ -23,6 +23,12 @@ https://en.wikipedia.org/wiki/Master_boot_record#PTE
 ### INT 13H
 https://en.wikipedia.org/wiki/INT_13H
 
+### segment addressing
+CS:IP (CS is Code Segment, IP is Instruction Pointer) points to the address where the processor will fetch the next byte of code.\
+SS:SP (SS is Stack Segment, SP is Stack Pointer) points to the address of the top of the stack\
+DS:SI (DS is Data Segment, SI is Source Index) is often used to point to string data that is about to be copied to ES:DI.\
+ES:DI (ES is Extra Segment, DI is Destination Index) is typically used to point to the destination for a string copy
+
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
 *[Writing a Bootloader Part 1](http://3zanders.co.uk/2017/10/13/writing-a-bootloader/) \
