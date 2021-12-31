@@ -24,6 +24,7 @@ https://en.wikipedia.org/wiki/Master_boot_record#PTE
 https://en.wikipedia.org/wiki/INT_13H
 
 ### INT 15H
+https://en.wikipedia.org/wiki/E820\
 https://wiki.osdev.org/Detecting_Memory_(x86)
 
 ### segment addressing
