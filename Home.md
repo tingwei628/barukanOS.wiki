@@ -31,7 +31,7 @@ https://wiki.osdev.org/Detecting_Memory_(x86)
 http://vitaly_filatov.tripod.com/ng/asm/asm_023.1.html
 
 ### segment addressing
-`segment:offset = logical address (16-bit) in read mode`\
+`segment:offset = logical address (16-bit) in real mode`\
 `segment * 16 + offset = physical address (20-bit) in real mode`
 
 CS:IP (CS is Code Segment, IP is Instruction Pointer) points to the address where the processor will fetch the next byte of code.\
