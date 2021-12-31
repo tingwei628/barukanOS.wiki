@@ -23,6 +23,9 @@ https://en.wikipedia.org/wiki/Master_boot_record#PTE
 ### INT 13H
 https://en.wikipedia.org/wiki/INT_13H
 
+### INT 15H
+https://wiki.osdev.org/Detecting_Memory_(x86)
+
 ### segment addressing
 CS:IP (CS is Code Segment, IP is Instruction Pointer) points to the address where the processor will fetch the next byte of code.\
 SS:SP (SS is Stack Segment, SP is Stack Pointer) points to the address of the top of the stack\
