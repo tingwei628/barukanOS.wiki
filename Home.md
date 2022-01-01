@@ -41,7 +41,7 @@ ES:DI (ES is Extra Segment, DI is Destination Index) is typically used to point 
 
 ### GDT
 https://wiki.osdev.org/GDT \
-http://www.brokenthorn.com/Resources/OSDev8.html\
+http://www.brokenthorn.com/Resources/OSDev8.html \
 [進入保護模式（一）：加載GDTR](http://petpwiuta.github.io/2020/05/09/%E8%BF%9B%E5%85%A532%E4%BD%8D%E4%BF%9D%E6%8A%A4%E6%A8%A1%E5%BC%8F%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E5%8A%A0%E8%BD%BDGDTR/)
 
 ### 文件
