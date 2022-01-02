@@ -48,8 +48,8 @@ http://www.brokenthorn.com/Resources/OSDev8.html \
 `segment descriptor:offset`
 
 ### paging
+https://www.cnblogs.com/lanrenxinxin/p/4735027.html \
 https://zhuanlan.zhihu.com/p/152119007 \
-https://0xax.gitbooks.io/linux-insides/content/Theory/linux-theory-1.html \
 https://www.intel.com/content/www/us/en/architecture-and-technology/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.html
 
 ### 文件
