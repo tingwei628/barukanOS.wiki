@@ -52,6 +52,10 @@ https://www.cnblogs.com/lanrenxinxin/p/4735027.html \
 https://zhuanlan.zhihu.com/p/152119007 \
 https://www.intel.com/content/www/us/en/architecture-and-technology/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.html
 
+### PIC(Programmable Interrupt Controller)
+https://stenlyho.blogspot.com/2008/08/pic.html
+
+
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
 *[Writing a Bootloader Part 1](http://3zanders.co.uk/2017/10/13/writing-a-bootloader/) \
