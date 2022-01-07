@@ -61,6 +61,14 @@ https://wiki.osdev.org/Programmable_Interval_Timer
 
 ### CPL vs. DPL vs. RPL
 https://stackoverflow.com/a/36631763/5321961
+```
+CPL <= DPL
+RPL <= DPL
+```
+The RPL is intended to represent the privilege level of the procedure that originates a selector. \
+An internal processor register records the current privilege level (CPL). \
+Normally the CPL is equal to the DPL of the segment that the processor is currently executing.
+
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
