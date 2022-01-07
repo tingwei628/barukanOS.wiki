@@ -60,6 +60,7 @@ https://wiki.osdev.org/8259_PIC
 https://wiki.osdev.org/Programmable_Interval_Timer
 
 ### CPL vs. DPL vs. RPL
+https://www.csie.ntu.edu.tw/~wcchen/asm98/asm/proj/b85506061/chap3/privilege.html \
 https://stackoverflow.com/a/36631763/5321961
 ```
 CPL <= DPL
