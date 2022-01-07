@@ -70,6 +70,9 @@ Normally the CPL is equal to the DPL of the segment that the processor is curren
 ### Flags register
 https://en.wikipedia.org/wiki/FLAGS_register
 
+### TSS
+https://wiki.osdev.org/Task_State_Segment
+
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
 *[Writing a Bootloader Part 1](http://3zanders.co.uk/2017/10/13/writing-a-bootloader/) \
