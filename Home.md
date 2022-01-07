@@ -59,6 +59,8 @@ https://wiki.osdev.org/8259_PIC
 ### PIT
 https://wiki.osdev.org/Programmable_Interval_Timer
 
+### CPL vs. DPL vs. RPL
+https://stackoverflow.com/a/36631763/5321961
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
