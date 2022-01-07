@@ -67,6 +67,8 @@ The RPL is intended to represent the privilege level of the procedure that origi
 An internal processor register records the current privilege level (CPL). \
 Normally the CPL is equal to the DPL of the segment that the processor is currently executing.
 
+### Flags register
+https://en.wikipedia.org/wiki/FLAGS_register
 
 ### 文件
 [鳥哥 - 第十九章、開機流程、模組管理與 Loader](http://linux.vbird.org/linux_basic/0510osloader.php) \
