@@ -79,11 +79,10 @@ https://wiki.osdev.org/Task_State_Segment
 [osdev](https://wiki.osdev.org/Main_Page) \
 [nasm tutorial](https://cs.lmu.edu/~ray/notes/nasmtutorial/)
 ### 參考影片
-[nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos) \
-*[Ed Nutting](https://www.youtube.com/playlist?list=PLKbvCgwMcH7BX6Z8Bk1EuFwDa0WGkMnrz) \
-[Poncho](https://www.youtube.com/channel/UC15iQ_QzTPxB6yGzzifJfKA/playlists) \
+[nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos)
 
 
 ### todo
 使用 UEFI \
-使用 Grub
+使用 Grub \
+eBPF
