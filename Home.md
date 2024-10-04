@@ -89,4 +89,7 @@ https://wiki.osdev.org/Task_State_Segment
 使用 UEFI \
 使用 Grub \
 eBPF \
-refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...)
+refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
+FAT 32 \
+network drivers \
+EXT 2/3
