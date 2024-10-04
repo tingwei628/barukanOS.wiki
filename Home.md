@@ -50,7 +50,10 @@ http://www.brokenthorn.com/Resources/OSDev8.html \
 ### paging
 https://www.cnblogs.com/lanrenxinxin/p/4735027.html \
 https://zhuanlan.zhihu.com/p/152119007 \
-https://www.intel.com/content/www/us/en/architecture-and-technology/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.html
+
+
+// intel 的手冊 裡面有 paging 的介紹 \
+https://www.intel.com/content/www/us/en/content-details/782158/intel-64-and-ia-32-architectures-software-developer-s-manual-combined-volumes-1-2a-2b-2c-2d-3a-3b-3c-3d-and-4.html?wapkw=intel%2064%20and%20ia-32%20architectures%20software%20developer%27s%20manual&docid=782161
 
 ### PIC(Programmable Interrupt Controller)
 https://stenlyho.blogspot.com/2008/08/pic.html \
