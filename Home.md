@@ -93,3 +93,4 @@ refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
 FAT 32 \
 network drivers \
 EXT 2/3
+syscall: fork/open/close/exec/read/wait_pid
