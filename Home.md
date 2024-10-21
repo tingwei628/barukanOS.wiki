@@ -84,6 +84,9 @@ https://wiki.osdev.org/Task_State_Segment
 ### 參考影片
 [nanobyte](https://www.youtube.com/channel/UCSPIuWADJIMIf9Erf--XAsA/videos)
 
+### tutorials
+[64bit-os-tutorial](https://github.com/gmarino2048/64bit-os-tutorial/tree/master) \
+[A bare metal hello world in C for Risc-V using QEMU to test](https://github.com/chuckb/riscv-helloworld-c)
 
 ### todo
 使用 UEFI \
