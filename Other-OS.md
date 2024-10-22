@@ -11,6 +11,8 @@
 
 - https://github.com/Dcraftbg/MinOS
 
+- https://github.com/UnmappedStack/PotatOS
+
 ## Rust
 
 - https://github.com/bendudson/EuraliOS
