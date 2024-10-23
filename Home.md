@@ -94,7 +94,8 @@ https://wiki.osdev.org/Task_State_Segment
 eBPF [aya](https://aya-rs.dev/) \
 refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
 FAT 32 \
-network drivers \
 EXT 2/3 \
 syscall: fork/open/close/exec/read/wait_pid \
 add [move cursor in text mode](https://wiki.osdev.org/Text_Mode_Cursor)
+network driver \
+mouse driver \
