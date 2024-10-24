@@ -99,3 +99,7 @@ syscall: fork/open/close/exec/read/wait_pid \
 add [move cursor in text mode](https://wiki.osdev.org/Text_Mode_Cursor)
 network driver \
 mouse driver \
+audio driver \
+usb driver \
+add Symmetric Multi-Processing (SMP) \
+
