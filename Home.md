@@ -102,4 +102,5 @@ mouse driver \
 audio driver \
 usb driver \
 add Symmetric Multi-Processing (SMP) \
+add Bad Apple demo \
 
