@@ -13,8 +13,17 @@
 
 - https://github.com/UnmappedStack/PotatOS
 
+- https://github.com/lucianoforks/tetris-os
+
 ## Rust
 
 - https://github.com/bendudson/EuraliOS
 
 - https://github.com/vinc/moros?tab=readme-ov-file
+
+## Bad Apple anime
+
+- https://github.com/weyh/badapple-os-x86_64
+
+- https://github.com/shadow578/bad-apple-os
+
