@@ -105,3 +105,6 @@ usb driver \
 add Symmetric Multi-Processing (SMP) \
 add Bad Apple demo \
 
+## prerequisite
+
+[Hxd](https://mh-nexus.de/en/hxd/) \
