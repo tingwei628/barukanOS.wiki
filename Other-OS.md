@@ -15,6 +15,8 @@
 
 - https://github.com/lucianoforks/tetris-os
 
+- https://github.com/JustVic/melisa_kernel/tree/main
+
 ## Rust
 
 - https://github.com/bendudson/EuraliOS
