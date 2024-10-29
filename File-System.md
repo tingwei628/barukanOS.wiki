@@ -8,8 +8,13 @@
 - [Hxd](https://mh-nexus.de/en/hxd/)
 
 
-## format os.img
+## os.img
 
+- step1: create an empty img of 100MB 
+```sh
+ dd if=/dev/zero of=boot/os.img bs=512 count=204800
+```
+- step2: format to FAT16 with FreeDOS in bochs \
 [Partition and format your image file](https://bochs.sourceforge.io/doc/docbook/user/diskimagehowto.html)
 
 ## reference
