@@ -1,2 +1,18 @@
 # FAT 16
 
+
+## prerequisite
+
+- [Bochs]()
+- [FreeDOS]()
+- [Hxd](https://mh-nexus.de/en/hxd/)
+
+
+## format os.img
+
+[Partition and format your image file](https://bochs.sourceforge.io/doc/docbook/user/diskimagehowto.html)
+
+## reference
+- [Dissecting FAT 16 File System](https://havefunwhileulearn.blogspot.com/2010/05/dissecting-fat-16-file-system.html)
+- [Reading files from FAT16](http://39k.ca/reading-files-from-fat16/)
+- [The FAT File System](http://www.c-jump.com/CIS24/Slides/FAT/lecture.html)
