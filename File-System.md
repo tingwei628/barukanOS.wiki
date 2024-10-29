@@ -14,5 +14,6 @@
 
 ## reference
 - [Dissecting FAT 16 File System](https://havefunwhileulearn.blogspot.com/2010/05/dissecting-fat-16-file-system.html)
+- [FAT](http://flash-extractor.com/manual/fat/)
 - [Reading files from FAT16](http://39k.ca/reading-files-from-fat16/)
 - [The FAT File System](http://www.c-jump.com/CIS24/Slides/FAT/lecture.html)
