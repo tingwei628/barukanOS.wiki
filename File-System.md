@@ -11,7 +11,7 @@
 ## os.img
 
 - step1: create an empty img of 100MB \
-use bximage
+use bximage (in bochs directory)
 - step2: format to FAT16 with FreeDOS in bochs \
 [Partition and format your image file](https://bochs.sourceforge.io/doc/docbook/user/diskimagehowto.html)
 
