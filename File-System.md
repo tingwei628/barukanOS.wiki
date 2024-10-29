@@ -3,8 +3,8 @@
 
 ## prerequisite
 
-- [Bochs]()
-- [FreeDOS]()
+- [Bochs](https://bochs.sourceforge.io/)
+- [FreeDOS](https://www.freedos.org/)
 - [Hxd](https://mh-nexus.de/en/hxd/)
 
 
