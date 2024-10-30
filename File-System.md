@@ -16,6 +16,18 @@ use bximage (in bochs directory)
 - step2: format to FAT16 with FreeDOS in bochs \
 [Partition and format your image file](https://bochs.sourceforge.io/doc/docbook/user/diskimagehowto.html)
 
+
+## Partition
+
+According to this \
+![image](https://github.com/user-attachments/assets/30cee7b8-4db0-4534-b452-d7dab590338e)
+
+
+![image](https://github.com/user-attachments/assets/eef8b140-61e1-49fe-b7ba-47aa60d91bb2)
+
+Start of partition1 = 0x3F * 512 (per sector) = 0x7e00 
+
+
 ## reference
 - [Dissecting FAT 16 File System](https://havefunwhileulearn.blogspot.com/2010/05/dissecting-fat-16-file-system.html)
 - [FAT](http://flash-extractor.com/manual/fat/)
