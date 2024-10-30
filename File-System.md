@@ -25,7 +25,8 @@ According to this \
 
 ![image](https://github.com/user-attachments/assets/eef8b140-61e1-49fe-b7ba-47aa60d91bb2)
 
-Start of partition1 = 0x3F * 512 (per sector) = 0x7e00 
+0x3F = initial address of partition in LBA \
+Start address of partition1 = 0x3F * 512 (per sector) = 0x7e00 
 
 
 ## reference
