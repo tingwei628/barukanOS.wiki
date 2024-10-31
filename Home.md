@@ -94,6 +94,7 @@ https://wiki.osdev.org/Task_State_Segment
 [Grub2 and UEFI](https://wdicc.com/grub2-and-uefi/) \
 eBPF [aya](https://aya-rs.dev/) \
 refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
+add create/update/delete method to FAT16 \
 FAT 32 \
 EXT 2/3 \
 syscall: fork/open/close/exec/read/wait_pid \
