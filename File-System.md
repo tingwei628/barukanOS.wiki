@@ -34,3 +34,8 @@ Start address of partition1 = 0x3F * 512 (per sector) = 0x7e00
 - [FAT](http://flash-extractor.com/manual/fat/)
 - [Reading files from FAT16](http://39k.ca/reading-files-from-fat16/)
 - [The FAT File System](http://www.c-jump.com/CIS24/Slides/FAT/lecture.html)
+
+## Bios Parameter Block
+![image](https://github.com/user-attachments/assets/b2b0eebc-8cd8-4078-aff3-e02c25c157a0)
+
+
