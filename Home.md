@@ -95,6 +95,7 @@ https://wiki.osdev.org/Task_State_Segment
 eBPF [aya](https://aya-rs.dev/) \
 refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
 add create/update/delete method to FAT16 \
+add sub folders support to FAT16 \
 FAT 32 \
 EXT 2/3 \
 syscall: fork/open/close/exec/read/wait_pid \
