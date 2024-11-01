@@ -106,3 +106,6 @@ audio driver \
 usb driver \
 add Symmetric Multi-Processing (SMP) \
 add Bad Apple demo \
+add scrolling \
+add cursor moving \
+add more commands
