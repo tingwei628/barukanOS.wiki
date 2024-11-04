@@ -108,4 +108,6 @@ add Symmetric Multi-Processing (SMP) \
 add Bad Apple demo \
 add scrolling \
 add cursor moving \
-add more commands
+add more commands \
+modify examples/process into fork and exec and observing the context switch 
+
