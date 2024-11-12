@@ -12,7 +12,7 @@ sudo mv cross-linux-x64 /usr/bin
 
 ```
 1.Use bximage.exe (in the Bochs directory) to create an empty img (os.img) of 100MB
-2.Format os.img FAT 16 using FreeDOS in Bochs
+2.Use FreeDOS within Bochs to Format os.img to the FAT 16 file system
 ```
 
 - Step3: Compiling Using Makefiles
