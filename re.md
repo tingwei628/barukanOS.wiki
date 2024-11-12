@@ -1,4 +1,21 @@
-# Steps
+# barukanOS
+
+### Features
+
+- Support for long mode
+- Interrupt and exception handling
+- Printing characters on the screen
+- Memory manager with paging mechanism
+- 2MB page size support under 4-level paging
+- Timer handler for process management
+- Process manager for process scheduling
+- System call interface
+- PS/2 keyboard driver
+- Command-line interface for interacting with the OS kernel
+- FAT16 file system support
+
+
+### Build
 
 - Step1: Installing Linux Toolchains on Windows
 
@@ -43,9 +60,13 @@ make -f Makefile.windows fat16-examples
 make -f Makefile.windows qemu-os
 ```
 
-# References
 [dockcross/linux-x64](https://github.com/dockcross/dockcross) \
 [Bochs](https://bochs.sourceforge.io/) \
 [FreeDOS](https://www.freedos.org/) \
 [FAT 16](https://wiki.osdev.org/FAT#FAT_16) \
 [OSFMount](https://www.osforensics.com/tools/mount-disk-images.html)
+
+
+
+### Acknowledgements
+[Write Your Own Operating System From Scratch - Step by Step](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
