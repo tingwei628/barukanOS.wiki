@@ -94,6 +94,7 @@ https://wiki.osdev.org/Task_State_Segment
 [Grub2 and UEFI](https://wdicc.com/grub2-and-uefi/) \
 eBPF [aya](https://aya-rs.dev/) \
 refactor some asm codes to C codes (e.g. gdt, tss, pic, pit...) \
+[APCI](https://wiki.osdev.org/ACPI) \
 add create/update/delete method to FAT16 \
 add sub folders support to FAT16 \
 FAT 32 \
