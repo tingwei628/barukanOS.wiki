@@ -17,6 +17,8 @@
 
 - https://github.com/JustVic/melisa_kernel/tree/main
 
+- https://github.com/BBjaba/BAS-kernel
+
 ## Rust
 
 - https://github.com/bendudson/EuraliOS
