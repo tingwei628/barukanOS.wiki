@@ -25,6 +25,8 @@
 
 - https://github.com/vinc/moros?tab=readme-ov-file
 
+- https://github.com/toyamah/rusty-mikanos
+
 ## Bad Apple anime
 
 - https://github.com/weyh/badapple-os-x86_64
