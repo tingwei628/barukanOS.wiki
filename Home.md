@@ -111,5 +111,5 @@ add scrolling \
 add cursor moving \
 add more commands \
 modify examples/process into fork and exec and observing the context switch \
-[Port DOOM to my OS](https://x.com/valigo_gg/status/1984985460855259259)
+Port DOOM to my OS [X](https://x.com/valigo_gg/status/1984985460855259259),  [Tutorial](https://www.youtube.com/watch?v=NoHVjRVxnTo) 
 
