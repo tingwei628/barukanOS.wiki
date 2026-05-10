@@ -19,6 +19,8 @@
 
 - https://github.com/BBjaba/BAS-kernel
 
+- https://github.com/MazuNIX/mazu
+
 ## Rust
 
 - https://github.com/bendudson/EuraliOS
