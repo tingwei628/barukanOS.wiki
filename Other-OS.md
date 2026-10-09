@@ -29,6 +29,8 @@
 
 - https://github.com/toyamah/rusty-mikanos
 
+- https://github.com/microsoft/litebox
+
 ## Bad Apple anime
 
 - https://github.com/weyh/badapple-os-x86_64
